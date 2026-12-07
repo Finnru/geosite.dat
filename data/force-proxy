@@ -1,4 +1,5 @@
-#   YOUTUBE
+#  -------- YOUTUBE
+
 keyword:youtube
 c.pki.goog
 clients6.google.com
@@ -13,14 +14,41 @@ yt.be
 ytimg.com
 ytimg.l.google.com
 
-keyword:autodesk
-keyword:freeconnect
-keyword:whatsapp
-klipzona.biz
-streamer.ifi
-#-------------------Twitch ads 1080
+# ----------Twitch ads 1080
+
 ads.twitch.tv
 gql.twitch.tv
 playlist.ttvnw.net
 static-cdn.jtvnw.net
 usher.ttvnw.net
+
+# --------- telegram
+
+cdn-telegram.org
+comments.app
+contest.com
+fragment.com
+graph.org
+quiz.directory
+t.me
+tdesktop.com
+telega.one
+telegra.ph
+telegram-cdn.org
+telegram.dog
+telegram.me
+telegram.org
+telegram.space
+telesco.pe
+tg.dev
+ton.org
+tx.me
+usercontent.dev
+
+# ---------Other
+
+keyword:autodesk
+keyword:freeconnect
+keyword:whatsapp
+klipzona.biz
+streamer.ifi
